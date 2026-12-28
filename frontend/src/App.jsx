@@ -10,9 +10,6 @@ import Contact from './components/Contact'
 import Footer from './components/Footer'
 
 import TreatmentsPage from './pages/TreatmentsPage'
-import AdminLogin from './pages/admin/AdminLogin'
-import AdminDashboard from './pages/admin/AdminDashboard'
-import AppointmentsPage from './pages/admin/AppointmentsPage'
 
 function HomePage() {
   return (
@@ -39,11 +36,6 @@ function App() {
       {/* Public website */}
       <Route path="/" element={<HomePage />} />
       <Route path="/treatments" element={<TreatmentsPage />} />
-
-      {/* Admin portal */}
-      <Route path="/admin/login" element={<AdminLogin />} />
-      <Route path="/admin/dashboard" element={<AdminDashboard />} />
-      <Route path="/admin/appointments" element={<AppointmentsPage />} />
     </Routes>
   )
 }
