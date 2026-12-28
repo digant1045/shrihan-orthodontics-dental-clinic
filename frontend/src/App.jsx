@@ -1,38 +1,50 @@
+import { Routes, Route } from 'react-router-dom'
 
 import Navbar from './components/Navbar'
+import Hero from './components/Hero'
+import About from './components/About'
+import Treatments from './components/Treatments'
+import Doctors from './components/Doctors'
+import Appointment from './components/Appointment'
+import Contact from './components/Contact'
+import Footer from './components/Footer'
 
-function App() {
+import TreatmentsPage from './pages/TreatmentsPage'
+import AdminLogin from './pages/admin/AdminLogin'
+import AdminDashboard from './pages/admin/AdminDashboard'
+import AppointmentsPage from './pages/admin/AppointmentsPage'
+
+function HomePage() {
   return (
     <>
       <Navbar />
 
-      <main
-        id="home"
-        className="flex min-h-[70vh] items-center justify-center bg-teal-50 px-4 py-16"
-      >
-        <div className="max-w-2xl text-center">
-          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-teal-700">
-            Your Smile, Our Priority
-          </p>
-
-          <h1 className="text-3xl font-bold tracking-tight text-teal-950 sm:text-5xl">
-            Welcome to Shrihan Orthodontics and Dental Clinic
-          </h1>
-
-          <p className="mt-5 text-base leading-7 text-gray-600 sm:text-lg">
-            Compassionate dental care and personalized treatment for healthier,
-            more confident smiles.
-          </p>
-
-          <a
-            href="#appointment"
-            className="mt-8 inline-flex rounded-lg bg-teal-700 px-6 py-3 font-semibold text-white transition hover:bg-teal-800"
-          >
-            Book an Appointment
-          </a>
-        </div>
+      <main>
+        <Hero />
+        <About />
+        <Treatments />
+        <Doctors />
+        <Appointment />
+        <Contact />
       </main>
+
+      <Footer />
     </>
+  )
+}
+
+function App() {
+  return (
+    <Routes>
+      {/* Public website */}
+      <Route path="/" element={<HomePage />} />
+      <Route path="/treatments" element={<TreatmentsPage />} />
+
+      {/* Admin portal */}
+      <Route path="/admin/login" element={<AdminLogin />} />
+      <Route path="/admin/dashboard" element={<AdminDashboard />} />
+      <Route path="/admin/appointments" element={<AppointmentsPage />} />
+    </Routes>
   )
 }
 
