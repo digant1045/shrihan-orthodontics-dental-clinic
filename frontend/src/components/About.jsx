@@ -1,3 +1,4 @@
+
 const WHATSAPP_NUMBER = '919545658572'
 
 const WHATSAPP_MESSAGE =
@@ -16,7 +17,8 @@ function About() {
         <div className="relative">
           <img
             src="/images/about-orthodontic-consultation.jpg"
-            alt="Female orthodontist providing orthodontic care to a patient"
+            alt="Orthodontic consultation and personalized dental care at Shrihan Orthodontics & Dental Clinic in Bhugaon, Pune"
+            loading="lazy"
             className="h-72 w-full rounded-3xl object-cover shadow-lg sm:h-96 lg:h-[460px]"
           />
 

@@ -1,3 +1,4 @@
+
 const WHATSAPP_NUMBER = '919545658572'
 
 const WHATSAPP_MESSAGE =
@@ -74,7 +75,10 @@ function Contact() {
                 key={detail.title}
                 className="group min-w-0 rounded-2xl border border-slate-100 bg-white p-6 shadow-sm transition-all duration-300 ease-out hover:-translate-y-1 hover:border-teal-200 hover:shadow-lg"
               >
-                <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-teal-50 text-2xl text-teal-800 transition-colors duration-300 group-hover:bg-teal-800 group-hover:text-white">
+                <span
+                  aria-hidden="true"
+                  className="flex h-12 w-12 items-center justify-center rounded-xl bg-teal-50 text-2xl text-teal-800 transition-colors duration-300 group-hover:bg-teal-800 group-hover:text-white"
+                >
                   {detail.icon}
                 </span>
 

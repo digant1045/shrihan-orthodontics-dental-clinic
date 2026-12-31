@@ -1,3 +1,4 @@
+
 const WHATSAPP_NUMBER = '919545658572'
 
 const WHATSAPP_MESSAGE =
@@ -95,7 +96,11 @@ function Hero() {
           <div className="relative overflow-hidden rounded-3xl border border-white bg-white p-2 shadow-2xl shadow-teal-950/10">
             <img
               src="/images/hero-orthodontic.jpg"
-              alt="Orthodontic care at Shrihan Orthodontics & Dental Clinic"
+              alt="Orthodontic treatment and dental care at Shrihan Orthodontics & Dental Clinic in Bhugaon, Pune"
+              width="1024"
+              height="1024"
+              fetchPriority="high"
+              decoding="async"
               className="h-72 w-full rounded-2xl object-cover sm:h-96 lg:h-[520px]"
             />
 

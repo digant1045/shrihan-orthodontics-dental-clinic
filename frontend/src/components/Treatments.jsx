@@ -1,3 +1,4 @@
+
 import { useState } from 'react'
 
 const treatments = [
@@ -7,14 +8,15 @@ const treatments = [
     description:
       'Early orthodontic care focused on guiding dental development, managing habits, and addressing developing orthodontic concerns.',
     icon: '✦',
-    image:
-      'https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1200&q=85',
+    image: '/images/treatments/preventive-interceptive-orthodontics.jpg',
     details: [
       'Space maintainers and space regainers',
       'Habit-breaking appliances',
       'Early correction of developing malocclusions',
       'Growth modification in pediatric patients',
     ],
+    imageAlt:
+      'Preventive and early interceptive orthodontic treatment for children at Shrihan Orthodontics and Dental Clinic, Bhugaon, Pune',
   },
   {
     number: '02',
@@ -30,6 +32,8 @@ const treatments = [
       'Self-ligating bracket systems',
       'MBT / Roth prescription techniques',
     ],
+    imageAlt:
+      'Fixed orthodontic braces treatment for teeth alignment at a dental clinic in Pune',
   },
   {
     number: '03',
@@ -45,6 +49,8 @@ const treatments = [
       'Digital smile design and treatment simulation',
       'Interdisciplinary treatment planning',
     ],
+    imageAlt:
+      'Dental examination and orthodontic diagnostic assessment for personalized treatment planning',
   },
   {
     number: '04',
@@ -52,13 +58,14 @@ const treatments = [
     description:
       'Orthodontic and orthopedic appliance-based approaches designed according to the patient’s growth and treatment requirements.',
     icon: '✚',
-    image:
-      'https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1200&q=85',
+    image: '/images/treatments/functional-orthopedic-appliances.jpg',
     details: [
       'Myofunctional appliances',
       'Orthopedic expansion appliances',
       'Face mask therapy',
     ],
+    imageAlt:
+      'Functional orthodontic and orthopedic dental appliances used in jaw growth guidance',
   },
   {
     number: '05',
@@ -66,14 +73,15 @@ const treatments = [
     description:
       'Treatment approaches for different bite, alignment, and jaw-related orthodontic concerns.',
     icon: '◇',
-    image:
-      'https://images.unsplash.com/photo-1606265752439-1f18756aa4b1?auto=format&fit=crop&w=1200&q=85',
+    image: '/images/treatments/correction-of-malocclusion.png',
     details: [
       'Crowding and spacing correction',
       'Deep bite / open bite management',
       'Anterior and posterior crossbite correction',
       'Class I, II, and III malocclusion management',
     ],
+    imageAlt:
+      'Orthodontic correction of malocclusion, teeth alignment and bite problems at a Pune dental clinic',
   },
   {
     number: '06',
@@ -81,13 +89,14 @@ const treatments = [
     description:
       'Discreet orthodontic treatment using clear aligners with digital planning and staged tooth movement.',
     icon: '▱',
-    image:
-      'https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=85',
+    image: '/images/treatments/clear-aligner-therapy.jpg',
     details: [
       'Clear aligner treatment',
       'Digital planning and aligner staging',
       'Minor to moderate malocclusion correction',
     ],
+    imageAlt:
+      'Transparent clear dental aligners for discreet orthodontic teeth straightening treatment in Pune',
   },
   {
     number: '07',
@@ -95,13 +104,14 @@ const treatments = [
     description:
       'Post-treatment care focused on maintaining orthodontic results and managing relapse when required.',
     icon: '♡',
-    image:
-      'https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1200&q=85',
+    image: '/images/treatments/retention-relapse-management.jpg',
     details: [
       'Fixed and removable retainers',
       'Long-term retention protocols',
       'Relapse correction and maintenance',
     ],
+    imageAlt:
+      'Orthodontic retainers used to maintain teeth alignment after braces treatment',
   },
   {
     number: '08',
@@ -109,41 +119,29 @@ const treatments = [
     description:
       'Orthodontic treatment options focused on smile enhancement and the specific needs of adult patients.',
     icon: '✧',
-    image:
-      'https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1200&q=85',
+    image: '/images/treatments/aesthetic-adult-orthodontics.jpg',
     details: [
       'Smile enhancement and smile designing',
       'Adult orthodontic treatment planning',
       'Lingual orthodontics',
     ],
+    imageAlt:
+      'Aesthetic adult orthodontic treatment for improved teeth alignment and smile appearance',
   },
   {
     number: '09',
-    title: 'Adjunctive Orthodontic Procedures',
-    description:
-      'Specialized orthodontic procedures used when additional support or techniques are required during treatment.',
-    icon: '＋',
-    image:
-      'https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1200&q=85',
-    details: [
-      'Temporary Anchorage Devices (TADs) / mini-implants',
-      'Forced eruption / intrusion techniques',
-      'Exposure and alignment of impacted teeth',
-    ],
-  },
-  {
-    number: '10',
     title: 'Surgical Orthodontics',
     description:
       'Orthodontic treatment coordinated with surgical care for patients requiring comprehensive jaw correction.',
     icon: '⚕',
-    image:
-      'https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1200&q=85',
+    image: '/images/treatments/surgical-orthodontics.png',
     details: [
       'Pre-surgical orthodontic preparation',
       'Post-orthognathic surgery finishing',
       'Coordination with oral and maxillofacial surgeons',
     ],
+    imageAlt:
+      'Surgical orthodontic treatment planning for patients requiring corrective jaw surgery',
   },
 ]
 
@@ -187,7 +185,7 @@ function Treatments() {
                 <div className="h-52 overflow-hidden bg-teal-50 sm:h-56">
                   <img
                     src={treatment.image}
-                    alt={`${treatment.title} treatment`}
+                    alt={treatment.imageAlt}
                     loading="lazy"
                     className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
                   />

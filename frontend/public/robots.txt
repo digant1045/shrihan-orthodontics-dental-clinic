@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shrihan-orthodontics-dental-clinic.vercel.app/sitemap.xml

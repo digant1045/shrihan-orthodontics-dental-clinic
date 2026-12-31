@@ -1,3 +1,4 @@
+
 const doctor = {
   name: 'Dr. Komal R Gosavi',
   qualification: 'BDS, MDS',
@@ -6,7 +7,8 @@ const doctor = {
   description:
     'Personalized orthodontic care focused on comprehensive treatment planning, healthy smiles, and confident results.',
   image: '/images/dr-komal-gosavi.jpeg',
-  imageAlt: 'Dr. Komal R Gosavi',
+  imageAlt:
+    'Dr. Komal R Gosavi, BDS, MDS Orthodontist and Invisalign Provider at Shrihan Orthodontics & Dental Clinic, Bhugaon, Pune',
 }
 
 const WHATSAPP_NUMBER = '919545658572'

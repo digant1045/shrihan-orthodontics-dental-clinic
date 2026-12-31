@@ -1,3 +1,4 @@
+
 import { useState } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 
@@ -44,21 +45,23 @@ function Navbar() {
         className="mx-auto flex max-w-[1440px] items-center justify-between px-4 py-4 sm:px-6 lg:px-8"
         aria-label="Main navigation"
       >
+        {/* Clinic Logo and Name */}
         <Link
           to="/"
           onClick={closeMenu}
           className="flex min-w-0 items-center gap-3"
           aria-label="Shrihan Orthodontics and Dental Clinic home"
         >
-          <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-teal-700 text-xl font-bold text-white">
+          <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-teal-700 text-2xl font-bold text-white shadow-sm">
             S
           </span>
 
           <span className="min-w-0">
-            <span className="block text-sm font-bold leading-tight text-teal-950 sm:text-base">
+            <span className="block text-lg font-extrabold leading-tight tracking-tight text-teal-950 sm:text-xl">
               Shrihan
             </span>
-            <span className="block text-xs leading-tight text-gray-600 sm:text-sm">
+
+            <span className="block text-xs font-semibold leading-tight text-teal-800 sm:text-sm">
               Orthodontics & Dental Clinic
             </span>
           </span>
